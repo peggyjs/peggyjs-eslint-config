@@ -9,7 +9,7 @@ import stylistic from "@stylistic/eslint-plugin";
 export default [
   ...ignores,
   {
-    files: ["**/*.js", "**/*.cjs", "**/*.mjs", "**/*.ts"],
+    files: ["**/*.js", "**/*.cjs", "**/*.mjs", "**/*.ts", "**/*.mts", "**/*.cts"],
     plugins: {
       "@stylistic": stylistic,
     },

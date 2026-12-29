@@ -166,7 +166,7 @@ export const rules = {
   "@typescript-eslint/restrict-template-expressions": "off", // Can't config
   "@typescript-eslint/return-await": "off", // Can't config
   "@typescript-eslint/strict-boolean-expressions": "off", // Can't config
-  "@typescript-eslint/strict-void-return": "error",
+  "@typescript-eslint/strict-void-return": "off", // Doesn't hurt
   "@typescript-eslint/switch-exhaustiveness-check": "off", // Can't config
   "@typescript-eslint/triple-slash-reference": "error",
   // Deprecated

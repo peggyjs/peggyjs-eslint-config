@@ -2,7 +2,7 @@ import { rules } from "./rules/ts.js";
 import tslint from "typescript-eslint";
 
 const ts = {
-  files: ["**/*.ts"],
+  files: ["**/*.ts", "**/*.mts", "**/*.cts"],
   ...tslint.configs.base,
   rules,
 };
